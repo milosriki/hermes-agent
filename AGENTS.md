@@ -2,6 +2,21 @@
 
 Instructions for AI coding assistants and developers working on the hermes-agent codebase.
 
+## Canonical Workspace Rule (No Duplicate Projects)
+
+- Work in the original project folder only. Confirm the canonical path with `pwd`, `git rev-parse --show-toplevel`, or Milos's explicit path before editing.
+- Do not create duplicate project folders, draft copies, sandbox copies, isolated worktrees, IDE-only workspaces, or parallel clones unless Milos explicitly approves isolation first.
+- If another agent or IDE is active on the project, coordinate in the same folder and preserve existing user/agent changes.
+- The shared venv fallback below is not approval to create worktree copies.
+
+## Milos Cross-Machine Continuity
+
+- This branch is for Milos's local/private Hermes setup, not an upstream NousResearch contribution.
+- When continuing from another machine, read `docs/local/milos-continuity.md` and `.agent/project-state.json` before editing.
+- On Milos's canonical Mac, also read `/Users/moneymakingactivities/.hermes/continuity/README.md`.
+- Push only to Milos-owned/private remotes. Do not push, PR, or merge this local fleet work into `NousResearch/hermes-agent`.
+- Never commit `.env`, OAuth state, profile credential stores, messaging tokens, API keys, or provider tokens.
+
 ## Development Environment
 
 ```bash

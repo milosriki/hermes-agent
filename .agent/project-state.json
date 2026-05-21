@@ -1,0 +1,33 @@
+{
+  "project_name": "Hermes Local Control Cockpit",
+  "description": "Milos-owned local Hermes fleet configuration, Kanban cockpit, cross-profile routing, and safe cross-machine continuation.",
+  "team_scale": "solo",
+  "current_phase": "5-ship-local",
+  "start_date": "2026-05-19",
+  "last_updated": "2026-05-21T10:30:00Z",
+  "updated_by": "Codex",
+  "canonical_repo": "/Users/moneymakingactivities/.hermes/hermes-agent",
+  "branch": "codex/hermes-control-cockpit",
+  "remotes": {
+    "fork": "https://github.com/milosriki/hermes-agent.git",
+    "origin_fetch": "git@github.com:NousResearch/hermes-agent.git",
+    "origin_push": "DISABLED"
+  },
+  "phase_history": [
+    {
+      "phase": "5-ship-local",
+      "status": "in_progress",
+      "entry_date": "2026-05-21T10:30:00Z",
+      "summary": "Local Hermes cockpit branch and max-intelligence profile fleet configured for Milos-owned continuation only."
+    }
+  ],
+  "health_metrics": {
+    "kanban_diagnostics": "clean",
+    "config_check": "passed",
+    "profile_model_alignment": "gpt-5.5/openai-codex/xhigh",
+    "upstream_push_guard": "enabled",
+    "curator": "enabled_daily"
+  },
+  "blocking_issues": [],
+  "next_gate": "Keep work local/private, verify future changes, and use Kanban for cross-session continuation."
+}

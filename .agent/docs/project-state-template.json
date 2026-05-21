@@ -1,0 +1,16 @@
+{
+  "project_name": "",
+  "description": "",
+  "team_scale": "solo",
+  "current_phase": "0-context",
+  "start_date": "",
+  "last_updated": "",
+  "updated_by": "",
+  "canonical_repo": "",
+  "branch": "",
+  "remotes": {},
+  "phase_history": [],
+  "health_metrics": {},
+  "blocking_issues": [],
+  "next_gate": ""
+}
